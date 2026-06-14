@@ -1,0 +1,63 @@
+Day 1
+- setup network diagram
+- Trunking
+- Etherchannel with LinkAggregationControlProtocol (review modes)
+- suricata (paid). syslog server
+- Elastic Search, syslog server
+- VM WorkstationIR-Elastic Sys, root/C1sc0123 (CRTL+ALT to escap app), 
+- Sample/Simulation of logs sent to a syslog server (Elastic Search)
+- review orange indicator in the port (port/speed negotiating, i think)
+- guestshell enable (how to enable containerization)
+-EEM
+- alias exec bp show ip int brief | exc down (sample command to do alias / or shortcut), do bp to execute alias bp
+- use visual studio to create a json program
+- use postman to run the json program
+- Body, Authorization, Header
+ASSIGNMENT
+- INSTALL AUTO1 AND AUTO2 in VMware Workstation
+
+CCNP Passing Record 100% and AUTOMATION
+ENCORE 400USD
+
+json and python5
+no more wireless in ccnp
+
+PHYSICAL PC ---> VM (Takes ram/cpu 4GIG while ------> use docker container 40MB
+networking chuck docker
+
+!@
+conf t
+int g1
+ip addr dhcp
+no shut
+end
+------------------------
+
+conf t
+line vty 0 14
+transport input all
+exec-time 0 0
+login local
+end
+
+conf t
+logging on
+logging host 208.8.8.133 transport udp port 9001
+logging trap informational
+end
+------------------------
+
+config t
+login on-failure log
+login on-succ log
+end
+-----------------------
+config t
+access-list 100 deny ip any host 208.8.8.153
+
+---------------------
+remove ACL
+int g0/0
+no ip access-group 100 in
+
+https://codeshare.io/2By1N9
